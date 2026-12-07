@@ -1,0 +1,5 @@
+still-*.png
+render-progress.log
+build-run*.log
+audio.wav
+__pycache__/
